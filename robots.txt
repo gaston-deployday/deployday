@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /assets/video/
 
 Sitemap: https://www.deployday.com/sitemap.xml
